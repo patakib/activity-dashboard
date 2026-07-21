@@ -1,0 +1,21 @@
+[project]
+name = "activity-dashboard"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "patakib", email = "balint.pataki.automation@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+
+[tool.uv]
+package = true
+
+[project.scripts]
+dashboard = "dashboard.dashboard:main"
+etl = "etl.etl:main"
+
